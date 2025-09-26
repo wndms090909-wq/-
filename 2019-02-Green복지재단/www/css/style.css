@@ -1,0 +1,275 @@
+/* 공통 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 여백 */
+
+/* li장식제거 */
+li {
+    list-style: none;
+}
+
+/* a 글자색 밑줄 */
+a {
+    text-decoration: none;
+    color: #333333;
+}
+
+/* 이미지 위아래 정렬, max-width */
+img {
+    vertical-align: middle;
+    max-width: 100%;
+}
+
+/* 기울기 */
+address,
+i,
+em {
+    font-style: normal;
+}
+
+/* .blind */
+.blind {
+    position: absolute;
+    top: -9999999px;
+}
+
+html {
+    font-size: 10px;
+}
+
+/* 글씨체, 글자크기 */
+body {
+    font-size: 16px;
+    color: #333333;
+    font-family: "돋움", dotum, sans-serif;
+}
+
+.inner-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* header */
+header {
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    /* background-color: aliceblue; */
+    align-items: flex-end;
+    position: relative;
+    /* box-shadow: 2px 2px */
+}
+
+.logo {
+    line-height: 100px;
+}
+
+.logo a {
+    color: #3cb149;
+}
+
+.logo a span {
+    color: #434748;
+}
+
+.main-menu {
+    display: flex;
+    margin-right: 20px;
+}
+
+.main-menu>li {
+    position: relative;
+}
+
+.main-menu>li>a {
+    display: block;
+    line-height: 50px;
+    padding: 0 40px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.main-menu>li:hover>a {
+    background: #3cb149;
+    color: #fff;
+}
+
+.depth1 {
+    display: none;
+    position: absolute;
+    text-align: center;
+    line-height: 40px;
+    /* background-color: pink; */
+    width: 100%;
+    left: 0;
+}
+
+.sub-bg {
+    position: absolute;
+    width: 100%;
+    height: 130px;
+    background: #eee;
+    left: 0;
+    top: 100px;
+    display: none;
+}
+
+/* .main-slider-wrap */
+.main-slider-wrap {
+    height: 300px;
+    overflow: hidden;
+}
+
+.main-slider-list {
+    display: flex;
+    /* width: 300%; */
+}
+
+.main-slider-list>div {
+    position: relative;
+    flex: 0 0 100%;
+}
+
+.main-slider-list>div .text-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    font-size: 50px;
+    padding: 30px 0;
+    transform: translate(-50%, -50%);
+    width: 60%;
+    text-align: center;
+}
+
+.main-slider-list>div .img-box {
+    height: 300px;
+}
+
+.main-slider-list>div .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* .container */
+.container {
+    height: 200px;
+    display: flex;
+    justify-content: space-between;
+    /* background-color: pink; */
+    padding-top: 5px;
+}
+
+.container>section {
+    padding: 10px;
+}
+
+.title {
+    margin-bottom: 10px;
+}
+
+.notice-wrap {}
+
+.notice {}
+
+.notice>li {}
+
+.notice>li>a {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    line-height: 1.7;
+}
+
+.gallery-wrap {}
+
+.gallery {
+    display: flex;
+    gap: 20px;
+}
+
+.gallery>li {}
+
+.gallery>li span {
+    display: block;
+    text-align: center;
+}
+
+.gallery>li span:last-child {
+    margin-top: 10px;
+}
+
+.content-banner-wrap {}
+
+.content-banner {
+    background: url(../images/con-banner.jpg) no-repeat;
+    padding: 30px 30px;
+    background-size: cover;
+}
+
+.content-banner p {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 2px;
+}
+
+/* footer */
+footer {
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-logo {
+    font-size: 32px;
+}
+
+/* .popup-wrap */
+.popup-wrap{
+    position: fixed;
+    background: rgba(0, 0, 0, 0.7);
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    display: none;
+}
+
+.popup{
+    position: absolute;
+    background: #fff;
+    width: 600px;
+    height: 380px;
+    left: 50%;
+    top: 200px;
+    transform: translateX(-50%);
+    padding: 30px;
+}
+.popup h2{
+    border-bottom: 2px solid #3cb149;
+    padding-bottom: 20px;
+}
+
+.popup .popup-text{
+    line-height: 2;
+    font-size: 20px;
+    font-weight: 600;
+    padding-top:15px;
+}
+
+.popup .close-btn>a{
+    position: absolute;
+    right: 30px;
+    bottom: 30px;
+    background: #3cb149;
+    border-radius: 40px;
+    padding: 10px 20px;
+    color: #fff;
+    /* font-weight: 600; */
+}

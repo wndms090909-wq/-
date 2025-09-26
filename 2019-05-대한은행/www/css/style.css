@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+img {
+    vertical-align: middle;
+    max-width: 100%;
+}
+
+.blind {
+    position: absolute;
+    top: -99999px;
+}
+
+body {
+    font-family: "돋움", dotum, sans-serif;
+    color: #333;
+}
+
+.inner {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    height: 100px;
+    border-bottom: 1px solid #0076BE;
+}
+
+header>.inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: inherit;
+}
+
+.main-menu {
+    display: flex;
+    margin-right: 20px;
+}
+
+.main-menu>li {
+    position: relative;
+    /* border: 1px solid black; */
+}
+
+.main-menu>li>a {
+    display: block;
+    line-height: 50px;
+    padding: 0 60px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.main-menu>li:hover>a {
+    background: #0076BE;
+    color: #fff;
+}
+
+.depth1 {
+    /* display: none; */
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    line-height: 40px;
+    background: #ddd;
+    height: 0;
+    overflow: hidden;
+    transition: 0.5s;
+    z-index: 900;
+    /* border: 1px solid black; */
+}
+
+.depth1>li>a:hover {
+    color: #0076BE;
+    font-weight: 600;
+}
+
+.main-menu:hover .depth1 {
+    height: 170px;
+}
+
+.main-slider-wrap {
+    height: 300px;
+    overflow: hidden;
+}
+
+.main-slider-list {
+    height: inherit;
+    position: relative;
+}
+
+.main-slider-list>li {
+    position: absolute;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.main-slider-list>.active {
+    z-index: 100;
+    opacity: 1;
+}
+
+.main-slider-list>li .text-box {
+    position: absolute;
+    font-size: 40px;
+    font-weight: bold;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 30px 90px;
+    /* background: rgba(167, 202, 216, 0.63); */
+
+}
+
+.main-slider-list>li .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.container {
+    height: 200px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.container>section {
+    padding: 10px;
+    flex: 1;
+}
+
+.title {
+    margin-bottom: 10px;
+}
+
+.notice-gallery-wrap {}
+
+.tab-menu {
+    display: flex;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.tab-menu>li>a {
+    background: #eee;
+    display: block;
+    padding: 10px;
+}
+
+.tab-menu>.active>a {
+    background: #0076BE;
+    color: #fff;
+}
+
+.tab-list {
+    position: relative
+}
+
+.tab-list>div {
+    display: none;
+    position: absolute;
+}
+
+.tab-list>.active {
+    display: block;
+}
+
+.notice-list {
+    margin-top: 10px;
+}
+
+.notice-list>li>a {
+    display: flex;
+    justify-content: space-between;
+    line-height: 2;
+}
+
+.gallery-list {
+    display: flex;
+    gap: 15px;
+}
+
+.gallery-list>li {
+    flex: 1;
+}
+
+.gallery-list>li span {
+    display: block;
+    text-align: center;
+}
+
+.gallery-list>li span img {
+    width: 100%;
+    /* border: 1px solid saddlebrown; */
+}
+
+.gallery-list>li span:first-child {
+    width: 110px;
+    height: 110px;
+    overflow: hidden;
+}
+
+.content-banner-wrap {}
+
+.content-banner {
+    display: flex;
+    gap: 20px;
+}
+
+.content-banner>li {}
+
+.content-banner>li span {
+    display: block;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.quick-wrap {}
+
+.quick {
+    background: #f4f4f4 url(../images/notice_20190322_2.png) no-repeat 100%;
+    padding: 20px;
+
+}
+
+.quick p a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #e66b27;
+    border-radius: 50px;
+    color: #fff;
+    margin-top: 10px;
+    /* font-weight: 600; */
+}
+
+footer {
+    height: 100px;
+    background: #ddd;
+}
+
+footer>.inner {
+    display: flex;
+    height: inherit;
+    gap: 50px;
+    align-items: center;
+    /* justify-content: ; */
+}
+
+.footer-right .footer-menu {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.copy{}
+
+.popup {
+    background:#fff;
+    border: 3px solid #0076BE;
+    color: #333;
+    width: 600px;
+    height: 380px;
+    position: absolute;
+    top: 120px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    padding: 20px;
+    display: none;
+}
+
+.popup>.text{
+    margin-top: 30px;
+    line-height: 2;
+}
+
+.popup>.text>div {
+    margin: 30px;
+    font-weight: bold;
+}
+
+.popup .close-btn>a{
+    position: absolute;
+    right: 30px;
+    bottom: 30px;
+    background-color: #e66b27;
+    padding: 10px 20px;
+    color: #fff;
+
+}
